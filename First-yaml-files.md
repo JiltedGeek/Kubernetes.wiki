@@ -1,4 +1,6 @@
-My first yaml files for Kubernetes will install nginx.
+My first yaml files for Kubernetes will install nginx pods and service.
+
+https://www.youtube.com/watch?v=qmDzcu5uY1I
 
 The first file is de the deployment file named: **nginx-deployment.yml**
 
